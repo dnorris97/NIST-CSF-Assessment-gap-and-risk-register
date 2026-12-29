@@ -15,9 +15,9 @@ Cascade Goods is a 50-person online retailer. It uses cloud email and file stora
 | `nist-csf-gap-assessment.xlsx` | The company setup, the gap assessment and the risk register |
 | `RUNBOOK.md` | The steps I follow to run the assessment |
 
-## Where the work stands
+## Scope and results
 
-This is a work in progress. I selected 17 CSF outcomes across all six functions and have scored six so far.
+I assessed six CSF outcomes across three functions: Govern, Identify and Protect. Detect, Respond and Recover are outside the scope of this assessment.
 
 Each outcome gets a current and a target score: 0 is not done, 1 is partly done, 2 is mostly done and documented, and 3 is fully done and reviewed regularly. This is my own scale for the exercise, not the CSF Tiers.
 

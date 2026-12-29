@@ -8,7 +8,7 @@ Before scoring anything, I write down what the company does, what systems it rel
 
 ## 2. Choose the scope
 
-I pick outcomes from all six CSF functions: Govern, Identify, Protect, Detect, Respond and Recover. For a small company, a focused set is more useful than trying to cover everything.
+CSF 2.0 has six functions: Govern, Identify, Protect, Detect, Respond and Recover. For a small company, a focused set is more useful than trying to cover everything. This assessment covers Govern, Identify and Protect.
 
 ## 3. Gather evidence
 
